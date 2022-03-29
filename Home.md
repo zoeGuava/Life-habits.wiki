@@ -12,4 +12,4 @@
 3. merge `dev` into `main`
 
 ## deploy
-1. nothing here now......
+1. vercel
