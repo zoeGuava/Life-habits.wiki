@@ -1,5 +1,9 @@
 # develop flow
 
+## .env file
+in developing, need to add `.env.local` and put `REACT_APP_CLIENT_ID` in this file
+CLIENT_ID is your imgur client id
+
 ## create the new branch
 1. switch to `dev` branch
 2. pull the new data
