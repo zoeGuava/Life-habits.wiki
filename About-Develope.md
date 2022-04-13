@@ -9,7 +9,9 @@ CLIENT_ID is your imgur client id
 1. switch to `dev` branch
 2. pull the new data
 3. `git checkout -b branch_name`
-> example: feature/addUseContext_pencil
+> example: feature/P_addUseContext
+
+> example: feature/5_addUseContext
 
 ## merge
 1. create a PR to merge into `dev` branch
