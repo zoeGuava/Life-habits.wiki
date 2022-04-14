@@ -20,3 +20,4 @@ CLIENT_ID is your imgur client id
 
 ## deploy
 1. vercel
+2. github-page
